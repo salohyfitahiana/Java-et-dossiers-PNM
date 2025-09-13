@@ -1,0 +1,81 @@
+*{
+    background:papayawhip;
+}
+body{
+    
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.tête {
+    display: flex;
+    align-items: center;
+    background:rgb(202, 168, 168) ;
+}
+
+.My_logo{
+    background:rgb(202, 168, 168) ;
+    width: 27px;
+    margin-right: 10px;
+    margin-left: 15px;
+}
+
+.Titre_tête{
+    font-size: 20px;
+    background:rgb(202, 168, 168) ;
+}
+
+.welcom{
+    margin-bottom: 1cm; /* ou essaye 40px si tu préfères les pixels */
+    text-align: center;
+}
+
+
+
+.description{
+    text-align: center;
+}
+.boite{
+    margin: 0 auto;
+    margin-top: 1cm;
+    display: flex;
+    justify-content: space-between; /* espace entre les deux blocs */
+    align-items: center; /* aligne verticalement au centre */
+    gap: 10px; /* espace entre paragraphe et image */
+    padding: 20px;
+    background:rgb(202, 168, 168);
+    border: black 2px;
+    border-radius: 20px;
+    height: 200px;
+    width: 97%;
+    color: black;
+}
+.paragraphe{
+    background:rgb(202, 168, 168);
+    border: black;
+    border-radius: 10px;
+}
+.h2{
+    background:rgb(202, 168, 168);
+}
+.ul{
+    background:rgb(202, 168, 168);
+}
+.photo img {
+    width: 200px; /* ou une taille adaptée à ton image */
+    height: auto;
+    border-radius: 50px; /* pour les coins arrondis si tu veux */
+}
+.li{
+    background:rgb(202, 168, 168);
+}
+.img{
+    background:rgb(202, 168, 168);
+
+}
+.photo{
+    background:rgb(202, 168, 168);
+    border: black;
+    border-radius: 10px;
+}
+
+

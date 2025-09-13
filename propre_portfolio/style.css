@@ -1,0 +1,262 @@
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+}
+/* Header */
+
+.header {
+    background-color: black;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center; /* aligne verticalement */
+    justify-content: space-between; /* espace entre les deux blocs */
+}
+
+.logo_salohy {
+    display: flex;
+    align-items: center; /* aligne logo + texte verticalement */
+    gap: 20px;
+}
+
+.logo_salohy img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo_salohy p {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+    color: #8d8c8c;
+}
+
+.slogan p {
+    margin: 2px;
+    font-size: 14px;
+    color: #8d8c8c;
+}
+
+/* Container */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: #a05050;
+}
+
+.description {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.texte p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+.photo img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ddd;
+}
+/* Boutons */
+.navbar {
+  background-color: #333;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 80px; /* ⬅️ espace horizontal entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #00bcd4;
+}
+
+
+
+
+/* Compétences */
+.Competence {
+    display: flex;
+    justify-content: center;      /* centre horizontalement les 3 colonnes */
+    gap: 40px;                    /* espace entre chaque bloc */
+    padding: 40px;
+    background-color: #000000;
+    flex-wrap: wrap;              /* permet de passer en colonne sur mobile */
+}
+
+.Competence > div {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex: 1 1 250px;              /* chaque bloc prend au moins 250px */
+    max-width: 300px;
+}
+
+.Competence h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+.Competence ul {
+    list-style: none;            /* supprime les puces */
+    padding-left: 0;
+}
+
+.Competence li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+    padding-left: 8px;
+    position: relative;
+}
+
+.Competence li::before {
+    position: absolute;
+    left: 0;
+    color: #3498db;
+}
+
+
+/* Certificats */
+.back{
+    background: #a05050;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.Certificat {
+    padding: 40px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Certificat h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.Certificat > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.Certificat ul {
+    list-style: none; /* supprime les puces */
+    padding: 0;
+    margin: 0;
+}
+
+.Certificat li {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #333;
+}
+
+.Certificat a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.Certificat a:hover {
+    text-decoration: underline;
+}
+
+.duree_formation li {
+    color: #555;
+    font-style: italic;
+}
+
+/* Contact */
+.contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* permet l'affichage en colonne sur petit écran */
+  gap: 300px;
+  padding: 40px; 
+  background-color: #f2f2f2;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact .Droite,
+.contact .gauche {
+  flex: 1 1 300px;
+}
+
+.contact p {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+.contact a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+
+
+
